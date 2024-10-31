@@ -4,9 +4,14 @@
 This is the wiki portion of my 3rd Assignment for the vcc course in Oct 2024. It is a simple demonstration of a wiki.
 
 # Table of Contents
-
+<a href="Installation">Installation</a> <br>
+<a href="Contributing">Contributing</a> <br>
+<a href="Credits">Credits</a> <br>
+<a href="License">License</a>
 
 # Installation
+<a href="Download for iOS">Download for iOS</a> <br>
+<a href="Download for Android">Download for Android</a>
 
 # Contributing
 As a web developer, my primary focus is on creating seamless, high-performing, and visually appealing web experiences. I strive to write clean, efficient code and contribute in the following ways:
@@ -34,4 +39,5 @@ As a web developer, my primary focus is on creating seamless, high-performing, a
 # Credits
 **Instructor:** Michael Lewis
 # License
+<a href="License">License</a>
 
